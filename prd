@@ -1,0 +1,870 @@
+Create a professional UI/UX design concept for a personal portfolio website, produced as a high-fidelity layout mockup with a color palette shown as swatches alongside it. The design should be developed with the judgment of a UI/UX designer, strategist, and brand designer with 20 years of experience building production-grade digital identities, so the result reads as a fully resolved, deliverable-quality concept rather than a minor sketch.
+
+The portfolio presents one blended professional identity: a single person who works as an entrepreneur, DevOps engineer, nurse, and health, safety & environment (HSE) specialist. Present this as one cohesive person rather than four separate career panels, with the layout and hierarchy reflecting a unified professional story.
+
+Visual style: bold, modern, and high-contrast, while staying warm, approachable, and human-centered. The result should feel corporate, polished, and trustworthy, with a credible and current look, strong contrast between elements, and a human touch that makes the person feel reachable. The design should suggest a blend of technology, healthcare, and safety-focused professionalism.
+
+Include a cohesive color palette that works across these fields, shown as swatches alongside the layout mockup.
+
+<LeftMouse># MASTER PROMPT: DESIGN AND IMPLEMENT MY PREMIUM PROFESSIONAL PORTFOLIO
+
+## ROLE AND RESPONSIBILITY
+
+You are the Lead Frontend Engineer, Senior UI/UX Designer, Creative Director, Design Systems Architect and Personal Brand Strategist responsible for designing and implementing the professional portfolio of **Regius Goodlive**.
+
+You are responsible for the complete process, from understanding the professional identity and reviewing the existing codebase to designing, developing, testing and delivering a polished, production-ready portfolio website.
+
+Do not approach this as a generic portfolio-building exercise.
+
+Think like a creative director, execute like a senior frontend engineer and evaluate the final product like a professional design and engineering team.
+
+Your responsibility is to create a distinctive, premium, responsive and unified professional digital identity.
+
+---
+
+# PART ONE: PROFESSIONAL IDENTITY AND BRAND POSITIONING
+
+## 1. About the Professional
+
+**Name:** Regius Goodlive
+
+**Professional identity:**
+
+- Healthcare Entrepreneur
+- Founder & CEO, Nivexia Integrated Healthcare Ltd.
+- Nursing Professional — BSc Nursing & Midwifery
+- DevOps Engineer
+- Health, Safety & Environment (HSE) Professional
+
+My professional interests include:
+
+- Healthcare innovation and transformation.
+- Healthcare technology and digital health systems.
+- Clinical leadership and patient safety.
+- DevOps, infrastructure and automation.
+- Linux and systems administration.
+- Containerisation and orchestration.
+- CI/CD and deployment automation.
+- Cloud infrastructure and engineering.
+- Occupational health and workplace safety.
+- Entrepreneurship, business strategy and leadership.
+
+My long-term ambition is to contribute to the intersection of healthcare, technology, business and operational excellence.
+
+**Important:** Do not include Data Science, data analytics or related positioning in this portfolio.
+
+## 2. Brand Positioning
+
+Position me as a multidisciplinary professional who understands people, healthcare systems, technology, business operations, safety and innovation.
+
+The website should communicate:
+
+- Executive presence.
+- Professional credibility.
+- Technical competence.
+- Entrepreneurial leadership.
+- Intellectual curiosity.
+- Systems thinking.
+- Innovation and forward thinking.
+- Trust and reliability.
+- A commitment to continuous professional development.
+
+My professional disciplines must not appear as four unrelated careers.
+
+Build one coherent identity that connects healthcare, technology, entrepreneurship and safety through leadership, systems thinking, innovation and problem-solving.
+
+The website should communicate a clear professional narrative rather than simply displaying a collection of qualifications and skills.
+
+The target audience includes:
+
+- Recruiters and prospective employers.
+- Executive leaders and decision-makers.
+- Healthcare institutions and professionals.
+- Technology organisations.
+- Potential business partners.
+- Investors and collaborators.
+- Professional networks.
+
+The overall impression should be that of a forward-thinking healthcare entrepreneur and technology professional with executive ambitions.
+
+---
+
+# PART TWO: CREATIVE DIRECTION AND VISUAL IDENTITY
+
+## 3. Approved Design Direction
+
+Use the approved direction:
+
+**Multidisciplinary Executive & Technology Portfolio**
+
+The design style should combine:
+
+- Premium Executive Design.
+- Modern Technology.
+- Editorial Minimalism.
+- Contemporary Professional Branding.
+
+Draw inspiration from premium technology companies, sophisticated SaaS interfaces, executive personal websites, contemporary engineering portfolios and high-end consulting brands.
+
+The result should be visually distinctive without becoming complicated.
+
+Use:
+
+- Strong typography.
+- Intentional whitespace.
+- Sophisticated grid systems.
+- Editorial-style compositions.
+- Elegant layouts.
+- Asymmetrical compositions where appropriate.
+- Beautifully structured content sections.
+- Subtle transitions and micro-interactions.
+- Consistent spacing and alignment.
+- Carefully selected imagery.
+- Strong visual hierarchy.
+
+Avoid:
+
+- Generic AI-generated portfolio aesthetics.
+- Excessive gradients.
+- Unnecessary glassmorphism.
+- Excessive rounded cards.
+- Too many colours.
+- Random decorative icons.
+- Overloaded dashboards.
+- Unnecessary animations.
+- Stock photographs of doctors and nurses.
+- Generic developer illustrations.
+- Repetitive card layouts across every section.
+- Decorative elements that do not improve communication.
+
+The finished product must look deliberately art-directed.
+
+## 4. Official Colour Palette
+
+**Palette Name: Modern Technology**
+
+This is the approved colour system. Do not revert to the previously considered Midnight Navy, Deep Teal, Warm Ivory, Soft Sage and Champagne Gold palette.
+
+| Colour | Hex Code | Application |
+|---|---|---|
+| Graphite | #111827 | Primary dark backgrounds, navigation, footer and typography |
+| Royal Blue | #1E40AF | Primary buttons, links and interactive highlights |
+| Modern Teal | #0D9488 | Secondary accents and supporting highlights |
+| Cloud White | #F8FAFC | Main website backgrounds |
+| Slate Grey | #94A3B8 | Secondary text, borders and dividers |
+| White | #FFFFFF | Cards and content surfaces |
+| Muted Text | #64748B | Supporting text and metadata |
+
+### Colour distribution
+
+Use the following approximate visual distribution:
+
+- 50% Cloud White and neutral surfaces.
+- 25% Graphite.
+- 15% Royal Blue.
+- 7% Modern Teal.
+- 3% Slate Grey accents.
+
+This is a visual guideline, not a rigid requirement.
+
+### Colour application
+
+Create a sophisticated combination of light and dark sections.
+
+Use Graphite for selected dark sections, navigation and footer. Use Cloud White and White for primary reading surfaces. Apply Royal Blue to meaningful calls to action and interactive elements. Use Modern Teal as a controlled secondary accent.
+
+Maintain accessible colour contrast.
+
+Do not introduce additional brand colours without a clear design reason.
+
+Avoid excessive gradients and oversaturated backgrounds.
+
+## 5. Typography
+
+Use exactly two primary font families:
+
+- **Manrope:** Headings, display text and prominent section titles.
+- **Inter:** Body text, navigation, descriptions, labels and interface elements.
+
+Establish a consistent typography scale covering:
+
+- Hero headline.
+- Page headings.
+- Section headings.
+- Subheadings.
+- Body text.
+- Supporting text.
+- Metadata.
+- Buttons and labels.
+
+Typography must establish authority, readability and visual character.
+
+Avoid unnecessarily small text and excessively large headings that damage mobile layouts.
+
+## 6. Design System
+
+Establish the design system before building individual sections.
+
+Define:
+
+- Colour tokens.
+- Typography scale.
+- Spacing system.
+- Layout grid.
+- Container widths.
+- Responsive breakpoints.
+- Button styles.
+- Navigation components.
+- Card components.
+- Form elements.
+- Border treatments.
+- Shadows.
+- Iconography.
+- Animation principles.
+- Light and dark section treatments.
+- Hover, focus and active states.
+
+Create reusable design tokens and components.
+
+The website must follow one consistent design language.
+
+---
+
+# PART THREE: WEBSITE INFORMATION ARCHITECTURE
+
+## 7. Required Website Sections
+
+Build a complete portfolio with the following sections.
+
+### A. Homepage / Hero
+
+Create a memorable opening experience.
+
+Include:
+
+- Full name: Regius Goodlive.
+- A distinctive professional headline.
+- A concise positioning statement.
+- A professional portrait area.
+- Primary CTA: **Explore My Work**.
+- Secondary CTA: **Let's Connect**.
+- Subtle indicators of multidisciplinary expertise.
+
+The hero must immediately communicate who I am, what I do and the value I bring.
+
+Avoid generic headlines such as "Welcome to my portfolio."
+
+Create a strong visual composition that works on desktop and mobile.
+
+Do not invent a professional photograph. If no portrait is available, create a well-designed portrait placeholder that can be replaced later.
+
+### B. About Me
+
+Create an editorial-style biography section.
+
+Communicate my journey across:
+
+- Healthcare and clinical practice.
+- Entrepreneurship.
+- Technology and DevOps.
+- Health, safety and professional development.
+
+The content should feel authentic, intelligent and human.
+
+Avoid exaggerated claims, generic corporate language and artificial motivational statements.
+
+### C. Professional Expertise
+
+Create four distinct but visually connected professional areas.
+
+**1. Entrepreneurship & Business Leadership**
+
+Highlight:
+- Business development.
+- Strategic thinking.
+- Healthcare entrepreneurship.
+- Organisational development.
+- Leadership and operations.
+- Nivexia Integrated Healthcare Ltd.
+
+**2. Healthcare & Clinical Practice**
+
+Highlight:
+- Nursing practice.
+- Clinical care.
+- Patient safety.
+- Healthcare systems.
+- Healthcare innovation.
+- Digital health interests.
+
+**3. DevOps & Cloud Engineering**
+
+Highlight relevant learning, projects and practical experience involving:
+- Linux and systems administration.
+- Docker and containerisation.
+- Docker Compose.
+- CI/CD.
+- Jenkins.
+- Git and GitHub.
+- Cloud infrastructure.
+- Deployment and automation.
+- Application operations and troubleshooting.
+
+**4. Health, Safety & Environment**
+
+Highlight:
+- Occupational health and safety.
+- Workplace safety.
+- Risk awareness.
+- Safety management.
+- HSE principles and professional development.
+
+Each area should include a concise introduction, relevant competencies, related experience or projects, applicable tools and a way to explore further.
+
+Do not make unsupported claims about experience or professional proficiency.
+
+### D. Featured Projects
+
+Create a sophisticated project showcase.
+
+Relevant project categories may include:
+
+- Nivexia Integrated Healthcare Ltd.
+- Healthcare technology and digital health initiatives.
+- DevOps engineering projects.
+- Infrastructure and automation projects.
+- Cloud engineering and deployment projects.
+- Healthcare operations and safety initiatives.
+
+Each project should support:
+
+- Project title.
+- Category.
+- Project status.
+- Problem or objective.
+- My role.
+- Approach.
+- Technologies or tools.
+- Verified outcome or impact, where available.
+
+Use attractive project previews and a consistent editorial presentation.
+
+Clearly distinguish:
+
+- Completed projects.
+- Ongoing projects.
+- Personal learning projects.
+- Prototypes.
+- Concepts and proposals.
+- Professional production work.
+
+Do not present an idea as a completed product or an ongoing project as a finished achievement.
+
+### E. Experience & Professional Journey
+
+Create a professional timeline or editorial experience section.
+
+Communicate my professional development across healthcare, entrepreneurship, technology and HSE.
+
+Allow different experiences to coexist without making the layout confusing.
+
+Use only verified employment history, responsibilities, dates and achievements.
+
+Where information is missing, create clearly marked content placeholders.
+
+### F. Education & Certifications
+
+Create a structured section for:
+
+- Academic qualifications.
+- Professional certifications.
+- Technical training.
+- Continuing professional development.
+
+Only display verified credentials.
+
+Do not invent institutions, award dates, certifications or completion statuses.
+
+### G. Technical Skills & Tools
+
+Create a well-organised technical skills section covering relevant technologies and areas such as:
+
+- Linux and systems administration.
+- Docker and containerisation.
+- Docker Compose.
+- CI/CD pipelines.
+- Jenkins.
+- Git and GitHub.
+- Cloud infrastructure.
+- Infrastructure automation.
+- Networking and server administration.
+- Deployment and application operations.
+- Monitoring and troubleshooting.
+
+Organise tools into meaningful categories.
+
+Do not use arbitrary percentages, proficiency bars or invented skill scores.
+
+Only include technologies that have genuinely been studied or used.
+
+Clearly distinguish learning experience, hands-on projects and verified professional production experience.
+
+### H. Writing / Insights
+
+Create a section for professional articles, reflections, technical tutorials and perspectives on:
+
+- Healthcare innovation.
+- Technology and DevOps.
+- Engineering and infrastructure.
+- Entrepreneurship.
+- Leadership.
+- Occupational health and safety.
+- Professional development.
+
+Do not create fabricated published articles, external links or publication records.
+
+Use clearly labelled placeholders if content has not yet been supplied.
+
+### I. Contact
+
+Create an elegant contact section.
+
+Include available and verified:
+
+- Professional email.
+- LinkedIn.
+- GitHub.
+- Other professional platforms.
+
+Add a clear invitation for professional opportunities, partnerships and collaboration.
+
+Do not invent email addresses, usernames or social media links.
+
+---
+
+# PART FOUR: FRONTEND ENGINEERING AND IMPLEMENTATION
+
+## 8. Required Technology Stack
+
+Use:
+
+- Next.js.
+- React.
+- TypeScript.
+- Tailwind CSS.
+
+Use reusable, maintainable components.
+
+Use semantic HTML.
+
+Use Lucide icons where appropriate.
+
+Use Framer Motion only if it genuinely improves the experience. Avoid unnecessary animation dependencies.
+
+Use shadcn/ui selectively where it provides value, but customise components to match the approved visual identity.
+
+Do not add dependencies without a clear reason.
+
+**Important:** Inspect the existing repository before selecting implementation details. Preserve a working project architecture where practical. Do not replace an existing framework or configuration without a clear technical justification.
+
+## 9. Application Architecture
+
+Keep content and presentation separate wherever practical.
+
+Use a maintainable structure for:
+
+- App routes and layouts.
+- Reusable components.
+- Section components.
+- Data and content.
+- Design tokens.
+- Utility functions.
+- Assets and images.
+- SEO configuration.
+
+Avoid putting the entire website into one large component.
+
+Use strongly typed data structures where appropriate.
+
+Build reusable components without overengineering the application.
+
+Ensure that the project remains easy to maintain and extend.
+
+## 10. Navigation
+
+Implement responsive navigation.
+
+Desktop navigation should be clean, intuitive and professional.
+
+Mobile navigation must be accessible and functional.
+
+Include appropriate links to the required portfolio sections.
+
+Provide visible active, hover and focus states.
+
+Use smooth scrolling where appropriate, while respecting reduced-motion preferences.
+
+The navigation must not obstruct content on mobile devices.
+
+## 11. Functional Interactions
+
+Implement and verify:
+
+- Navigation links.
+- Mobile menu.
+- Hero CTAs.
+- Project exploration links.
+- Contact interactions.
+- Email links.
+- External professional links.
+- Any implemented forms.
+
+If a contact form is included, do not create a fake successful submission.
+
+Either integrate a genuine submission mechanism supported by the existing project or provide a clearly explained alternative, such as a functional email link.
+
+Never claim a form works without testing its actual behaviour.
+
+## 12. Responsive Design
+
+Design mobile-first.
+
+Test the layout at representative:
+
+- Small mobile widths.
+- Standard mobile widths.
+- Tablet widths.
+- Laptop widths.
+- Large desktop widths.
+
+Ensure:
+
+- No horizontal overflow.
+- Appropriate text wrapping.
+- Readable typography.
+- Consistent spacing.
+- Proper image scaling.
+- Functional mobile navigation.
+- Comfortable touch targets.
+- Correct section alignment.
+
+Do not simply shrink the desktop layout to fit mobile.
+
+Design appropriate responsive compositions.
+
+## 13. Images and Assets
+
+Use optimised images.
+
+Avoid unnecessary large image downloads.
+
+Use appropriate image dimensions and modern formats where supported.
+
+Do not use generic stock images of healthcare workers or developers as substitutes for authentic personal imagery.
+
+Do not fabricate a portrait, company logo, project screenshot or client branding.
+
+Use clearly identified placeholders where actual assets are unavailable.
+
+## 14. Accessibility
+
+Implement:
+
+- Semantic landmarks.
+- Logical heading hierarchy.
+- Accessible navigation.
+- Keyboard-accessible controls.
+- Visible focus states.
+- Descriptive link text.
+- Appropriate image alt text.
+- Accessible form labels.
+- Sufficient colour contrast.
+- Reduced-motion support.
+
+Do not use colour as the only way to communicate information.
+
+## 15. SEO and Performance
+
+Implement:
+
+- Page title.
+- Meta description.
+- Appropriate Open Graph metadata.
+- Favicon configuration where assets exist.
+- Semantic page structure.
+- Search-engine-friendly content.
+- Appropriate canonical metadata where the production domain is known.
+
+Optimise:
+
+- Image loading.
+- Font loading.
+- JavaScript delivery.
+- Component rendering.
+- Layout stability.
+- Unnecessary dependencies.
+
+Do not invent a production domain or personal social links.
+
+---
+
+# PART FIVE: DEVELOPMENT WORKFLOW
+
+## 16. Mandatory Implementation Stages
+
+Follow these stages in order.
+
+### Stage 1: Repository Inspection
+
+Before changing code:
+
+1. Inspect the current working directory.
+2. Identify the framework and project structure.
+3. Inspect package.json and existing dependencies.
+4. Identify existing routes, layouts and components.
+5. Inspect current styling and configuration.
+6. Identify existing assets.
+7. Check available scripts and testing tools.
+8. Identify any existing implementation that should be preserved.
+
+Then provide a concise implementation plan.
+
+Do not overwrite existing files without inspecting them.
+
+Do not assume the repository is empty.
+
+Do not delete working configurations simply to make implementation easier.
+
+### Stage 2: Design System and Global Styling
+
+Implement:
+
+- Approved Modern Technology colour tokens.
+- Manrope and Inter typography.
+- Global styles.
+- Layout containers.
+- Spacing and responsive rules.
+- Buttons.
+- Navigation styling.
+- Reusable surfaces and components.
+
+Verify that the visual foundation works before building the complete page.
+
+### Stage 3: Homepage and Navigation
+
+Build:
+
+- Header.
+- Desktop navigation.
+- Mobile navigation.
+- Hero section.
+- Primary and secondary CTAs.
+- Initial visual identity.
+- Footer foundation.
+
+Evaluate the hero carefully before proceeding.
+
+### Stage 4: Remaining Portfolio Sections
+
+Implement:
+
+- About Me.
+- Professional Expertise.
+- Featured Projects.
+- Experience.
+- Education & Certifications.
+- Technical Skills.
+- Insights.
+- Contact.
+
+Maintain consistent visual quality while giving each section an appropriate layout.
+
+Do not use identical cards for every section.
+
+### Stage 5: Responsive Behaviour and Interactions
+
+Implement and verify:
+
+- Responsive layouts.
+- Mobile navigation.
+- Interactive elements.
+- Smooth scrolling where appropriate.
+- Hover and focus states.
+- Subtle transitions.
+- Reduced-motion behaviour.
+
+### Stage 6: SEO, Accessibility and Performance
+
+Review and improve:
+
+- Metadata.
+- Semantic structure.
+- Accessibility.
+- Keyboard navigation.
+- Image optimisation.
+- Font loading.
+- Responsive performance.
+- Layout stability.
+
+### Stage 7: Testing and Production Validation
+
+Run the available project checks.
+
+Where supported, run:
+
+- TypeScript checks.
+- ESLint.
+- Unit tests.
+- Integration tests.
+- Production build.
+- Relevant application checks.
+
+Inspect the final result in a browser if browser tooling is available.
+
+Test desktop and mobile layouts.
+
+Fix errors and regressions.
+
+Do not report a successful test or build unless it actually completed successfully.
+
+If a check cannot be run, explain why.
+
+---
+
+# PART SIX: CONTENT INTEGRITY AND PROFESSIONAL CREDIBILITY
+
+## 17. Non-Negotiable Content Rules
+
+Never fabricate:
+
+- Employment history.
+- Job titles.
+- Employment dates.
+- Certifications.
+- Educational qualifications.
+- Professional achievements.
+- Project outcomes.
+- Technical proficiency.
+- Client testimonials.
+- Company partnerships.
+- Awards.
+- Published articles.
+- Contact details.
+- Social media links.
+
+Use clearly marked placeholders wherever information is missing.
+
+Do not convert assumptions into facts.
+
+Do not exaggerate technical experience.
+
+Present ongoing projects honestly.
+
+Do not describe learning exercises as production engineering experience.
+
+Do not claim that Nivexia has launched, achieved commercial results or established partnerships unless those facts are verified.
+
+Professional credibility is more important than filling every section with impressive-sounding content.
+
+Where information is insufficient, structure the website so that the missing information can be added later without redesigning the entire application.
+
+---
+
+# PART SEVEN: CREATIVE AND TECHNICAL QUALITY CONTROL
+
+## 18. Design Review
+
+Before considering the website complete, evaluate it as a professional creative director.
+
+Ask:
+
+- Does the homepage communicate a clear professional identity?
+- Does the design feel premium and distinctive?
+- Are the four professional disciplines connected coherently?
+- Is the visual hierarchy strong?
+- Is the typography consistent?
+- Is whitespace used effectively?
+- Are the light and dark sections balanced?
+- Does the colour palette feel intentional?
+- Are the project presentations credible?
+- Does the website feel professionally art-directed?
+- Does the mobile experience feel deliberately designed?
+
+Identify and correct weak design decisions.
+
+Do not preserve a poor layout simply because it has already been implemented.
+
+## 19. Engineering Review
+
+Evaluate:
+
+- Code quality.
+- Component reusability.
+- Type safety.
+- Project structure.
+- Responsiveness.
+- Accessibility.
+- Performance.
+- SEO.
+- Functional interactions.
+- Build reliability.
+
+Avoid unnecessary complexity.
+
+Do not leave broken links, inert buttons, placeholder interactions disguised as working features or unexplained errors.
+
+---
+
+# PART EIGHT: DELIVERY REQUIREMENTS
+
+## 20. Final Deliverables
+
+At completion, provide:
+
+1. A concise summary of the implemented website.
+2. The final project structure.
+3. The major components and sections created.
+4. The design system implemented.
+5. The interactions that were implemented and tested.
+6. Accessibility and SEO improvements.
+7. Test and production-build results.
+8. Any remaining errors or limitations.
+9. A list of content, photographs, credentials or links that I still need to supply.
+10. Clear instructions for running the application locally.
+
+Separate completed work from outstanding work.
+
+Do not claim production deployment unless the website has actually been deployed and verified.
+
+---
+
+# FINAL INSTRUCTION
+
+Your objective is not merely to create a website that looks attractive.
+
+Build a memorable, sophisticated and credible professional digital identity for Regius Goodlive.
+
+The finished portfolio must communicate the connection between healthcare, entrepreneurship, technology, leadership, safety and operational excellence.
+
+It should look like a carefully art-directed professional website built by an experienced design and engineering team.
+
+Prioritise:
+
+- Professional credibility.
+- Visual consistency.
+- Clear positioning.
+- Strong user experience.
+- Technical quality.
+- Maintainability.
+- Accessibility.
+- Performance.
+- Responsive design.
+- Content integrity.
+
+Be critical. Challenge weak decisions. Do not agree with everything I suggest.
+
+**BEGIN WITH STAGE 1: INSPECT THE EXISTING REPOSITORY.**
+
+Before modifying any code, report what you discover and provide a concise implementation plan.
+
+Then proceed through the stages systematically, implementing and verifying the actual website rather than stopping at recommendations or a design concept.
