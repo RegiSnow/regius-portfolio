@@ -1,0 +1,8 @@
+services:
+  web:
+    build:
+      context: .
+    image: regius-portfolio:1.0
+    ports:
+      - "8686:3000"
+    restart: unless-stopped
