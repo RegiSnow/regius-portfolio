@@ -1,230 +1,178 @@
-const disciplines = [
-  { number: "01", title: "Healthcare & clinical practice", body: "A nursing foundation grounded in patient care, clinical responsibility and the human outcomes behind every system." },
-  { number: "02", title: "Entrepreneurship & leadership", body: "Founder and CEO of Nivexia Integrated Healthcare Ltd., bringing a builder’s perspective to healthcare operations and innovation." },
-  { number: "03", title: "DevOps & infrastructure", body: "An engineering practice shaped by Linux, systems administration, containers, CI/CD, cloud infrastructure and automation." },
-  { number: "04", title: "Health, safety & environment", body: "A safety-focused lens on risk, responsible operations and the conditions people need to do their work well." },
+import Image from "next/image";
+import { ProjectShowcase } from "@/components/project-showcase";
+
+const areas = [
+  {
+    number: "01",
+    title: "Nursing & Healthcare",
+    description: "Clinical practice, healthcare operations and patient-centred services.",
+    details: "Nursing practice · ICU · Obstetrics & Gynaecology · Trauma/Burns · Patient safety · Care coordination · Clinical governance",
+    experience: "Rivers State University Teaching Hospital Registered Nurse Jan 2024 - Dec 2024",
+  },
+  {
+    number: "02",
+    title: "Healthcare Entrepreneurship",
+    description: "Building healthcare services and systems with a long-term view.",
+    details: "Business development · Service design · Operational planning · Team development · Digital healthcare infrastructure",
+  },
+  {
+    number: "03",
+    title: "DevOps & Software Engineering",
+    description: "Learning by building, configuring, deploying and troubleshooting.",
+    details: "Linux · Git & GitHub · Docker & Compose · Next.js · PostgreSQL · Vercel deployment",
+  },
+  {
+    number: "04",
+    title: "HSE & Occupational Safety",
+    description: "Risk awareness, prevention and safer working environments.",
+    details: "Hazard awareness · Risk assessment · Safety procedures · Safety culture",
+    experience: "Avaris Worldwide Ltd Occupational Health Nurse / HSE Officer Aug 2022 · Air Liquide Health and Safety Officer (HSE Volunteer) Sep 2020 - Mar 2021",
+  },
 ];
 
-const interests = ["Linux & systems administration", "Containers & orchestration", "CI/CD & deployment automation", "Cloud infrastructure", "Digital health systems", "Clinical leadership", "Patient safety", "Occupational health"];
-
-const experience = [
-  { role: "Registered Nurse", employer: "Rivers State University Teaching Hospital", dates: "Jan 2024 – Dec 2024" },
-  { role: "Occupational Health Nurse / HSE Officer", employer: "Avaris Worldwide Ltd", dates: "Aug 2022 · End date not provided" },
-  { role: "Health and Safety Officer (HSE Volunteer)", employer: "Air Liquide", dates: "Sep 2020 – Mar 2021" },
-  { role: "Founder & CEO", employer: "Nivexia Integrated Healthcare Ltd.", dates: "Dates not provided" },
+const journey = [
+  { title: "Nursing", description: "Clinical foundation across ICU, Obstetrics and Gynaecology, and Trauma/Burns." },
+  { title: "Entrepreneurship", description: "Founded Nivexia Integrated Healthcare Ltd." },
+  { title: "Technology", description: "Practical software and DevOps work." },
+  { title: "Next", description: "A technology-capable entrepreneur who understands both business and systems." },
 ];
 
 const credentials = [
-  { title: "HSE Certification", issuer: "Chartered Institute of Environmental Health and Safety", href: "https://ciehsglobal.us/" },
-  { title: "Basic Life Support", issuer: "American Heart Association", href: "https://www.heart.org/" },
-  { title: "Advanced Cardiovascular Life Support", issuer: "American Heart Association", href: "https://www.heart.org/" },
+  { label: "HSE Certification · Chartered Institute of Environmental Health and Safety", site: "ciehsglobal.us", href: "https://ciehsglobal.us/" },
+  { label: "Basic Life Support (BLS) · American Heart Association", site: "heart.org", href: "https://www.heart.org/" },
+  { label: "Advanced Cardiovascular Life Support (ACLS) · American Heart Association", site: "heart.org", href: "https://www.heart.org/" },
 ];
 
-const profiles = [
-  { label: "LinkedIn", href: "https://www.linkedin.com/in/regius-goodlive/" },
-  { label: "GitHub", href: "https://github.com/RegiSnow" },
-  { label: "X", href: "https://x.com/snow_regi78654" },
-];
-
-function SectionIntro({ label, title, copy, dark = false }: { label: string; title: string; copy?: string; dark?: boolean }) {
-  return (
-    <div className="mb-12">
-      <p className={`eyebrow${dark ? " eyebrow-on-dark" : ""}`}>{label}</p>
-      <h2 className="section-heading mt-5">{title}</h2>
-      {copy && <p className={`section-copy mt-5${dark ? " section-copy-on-dark" : ""}`}>{copy}</p>}
-    </div>
-  );
-}
-
-function Arrow({ diagonal = false }: { diagonal?: boolean }) {
-  return <span aria-hidden="true" className="text-xl">{diagonal ? "↗" : "→"}</span>;
-}
-
-function ProjectPlaceholder({ index, category }: { index: string; category: string }) {
-  return (
-    <article className="group flex min-h-72 flex-col justify-between border border-slate-300 bg-white p-7 transition-all duration-200 hover:-translate-y-1 hover:border-royal hover:shadow-xl hover:shadow-graphite/5">
-      <div className="flex items-center justify-between">
-        <span className="font-heading text-sm font-bold text-royal">{index}</span>
-        <span className="border border-slate-200 px-3 py-1 text-xs font-semibold text-slate-600">{category}</span>
-      </div>
-      <div>
-        <h3 className="text-2xl font-bold">Project details to be added</h3>
-        <p className="mt-3 text-sm leading-6 text-muted">A verified project description, role, tools and outcomes can be added here when available.</p>
-      </div>
-      <p className="flex items-center justify-between border-t border-slate-200 pt-4 text-sm font-semibold text-graphite">
-        <span>Content placeholder</span><Arrow diagonal />
-      </p>
-    </article>
-  );
+function Arrow() {
+  return <span aria-hidden="true">→</span>;
 }
 
 export default function HomePage() {
   return (
     <main id="main">
-      <section className="relative overflow-hidden border-b border-slate-200" id="home">
-        <div aria-hidden="true" className="pointer-events-none absolute inset-y-0 right-0 hidden w-[45%] grid-lines opacity-60 lg:block" />
-        <div className="container-shell relative grid min-h-[640px] items-center gap-12 py-16 md:py-20 lg:grid-cols-[1.15fr_.85fr]">
-          <div className="max-w-3xl">
-            <p className="eyebrow">Healthcare · Technology · Leadership</p>
-            <h1 className="mt-7 max-w-3xl text-[clamp(3.4rem,8vw,6.6rem)] font-extrabold leading-[.98] tracking-[-.065em]">Regius<br /><span className="text-royal">Goodlive</span></h1>
-            <p className="mt-7 max-w-2xl font-heading text-xl font-semibold leading-relaxed text-graphite sm:text-2xl">I bring care, technology, safety and enterprise into one way of building better systems.</p>
-            <p className="mt-4 max-w-xl text-base leading-7 text-muted">Nursing professional, DevOps engineer, HSE professional and healthcare entrepreneur. My work is connected by a focus on people and the systems that support them.</p>
-            <div className="mt-9 flex flex-wrap gap-3">
-              <a className="inline-flex min-h-12 items-center gap-3 bg-royal px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-graphite" href="#work">Explore my work <Arrow /></a>
-              <a className="inline-flex min-h-12 items-center border border-graphite px-6 py-3 text-sm font-semibold transition-colors hover:bg-graphite hover:text-white" href="#contact">Let’s connect</a>
-            </div>
-            <p className="mt-8 text-xs font-semibold uppercase tracking-[.14em] text-muted">Founder & CEO · Nivexia Integrated Healthcare Ltd.</p>
+      <section className="hero-grid" id="home">
+        <div className="hero-copy">
+          <p className="mb-5 text-[15px] font-semibold text-royal">Hello, I&apos;m</p>
+          <h1>Regius<br />Goodlive</h1>
+          <p className="hero-role hero-animate">Registered Nurse, Healthcare Entrepreneur and DevOps Engineer.</p>
+          <p className="hero-summary hero-animate-delay">Building healthcare ventures that solve real operational problems, and building, deploying and operating the software that supports them.</p>
+          <div className="hero-ctas">
+            <a className="btn btn-primary px-[30px] py-[18px] font-semibold" href="#work">Explore My Work <Arrow /></a>
+            <a className="btn btn-secondary px-7 py-4 font-semibold" href="#contact">Get in touch</a>
           </div>
-          <div className="relative mx-auto w-full max-w-[440px] lg:ml-auto">
-            <div aria-hidden="true" className="absolute -right-3 -top-3 h-24 w-24 border-r-2 border-t-2 border-teal sm:-right-5 sm:-top-5" />
-            <div className="relative flex aspect-[4/4.4] flex-col justify-between overflow-hidden bg-graphite p-7 text-white sm:p-9">
-              <div aria-hidden="true" className="absolute inset-0 grid-lines opacity-25" />
-              <div className="relative flex items-center justify-between">
-                <span className="text-xs font-semibold uppercase tracking-[.17em] text-slate-300">A connected practice</span>
-                <span className="size-2 rounded-full bg-teal" />
-              </div>
-              <div className="relative mx-auto flex w-full max-w-[270px] flex-col items-center gap-3 py-8">
-                <div className="grid size-24 place-items-center border border-teal/70 bg-graphite font-heading text-2xl font-extrabold">RG</div>
-                <div className="h-9 w-px bg-slate-500" />
-                <div className="grid w-full grid-cols-2 gap-2 text-center text-[.68rem] font-semibold uppercase tracking-[.08em]">
-                  <span className="border border-white/20 bg-white/5 px-2 py-3">Care</span>
-                  <span className="border border-white/20 bg-white/5 px-2 py-3">Technology</span>
-                  <span className="border border-white/20 bg-white/5 px-2 py-3">Safety</span>
-                  <span className="border border-white/20 bg-white/5 px-2 py-3">Enterprise</span>
-                </div>
-              </div>
-              <p className="relative border-l-2 border-teal pl-4 text-sm leading-6 text-slate-300">One professional identity, connected by systems thinking and a human-centred point of view.</p>
-            </div>
-            <div aria-hidden="true" className="absolute -bottom-3 -left-3 h-20 w-20 border-b-2 border-l-2 border-royal sm:-bottom-5 sm:-left-5" />
+        </div>
+        <div className="hero-photo-side">
+          <div className="portrait-slot">
+            <Image alt="Portrait" className="object-cover object-[center_40%]" fill priority sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 600px" src="/assets/styled-image.png" />
           </div>
         </div>
       </section>
 
-      <section className="bg-royal py-8 text-white" aria-label="Professional disciplines">
-        <div className="container-shell grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          {["Healthcare entrepreneur", "Nursing professional", "DevOps engineer", "HSE professional"].map((item, index) => (
-            <div className="flex items-center gap-3" key={item}><span className="font-heading text-xs font-bold text-blue-200">0{index + 1}</span><span className="text-sm font-semibold">{item}</span></div>
+      <section className="editorial-band reveal px-6 py-12 sm:px-10 sm:py-16 lg:px-16" id="about">
+        <p className="mb-5 text-[13px] font-semibold uppercase tracking-[.14em] text-blue-100">The thread</p>
+        <h2 className="max-w-[1000px] text-[clamp(2rem,3.6vw,46px)] font-bold leading-[1.2] tracking-[-.02em]">I enjoy understanding how things work and finding ways to make them <u className="thread-underline">work better.</u></h2>
+      </section>
+
+      <section className="container-shell grid gap-10 py-16 sm:py-20 lg:grid-cols-[1fr_1.4fr] lg:gap-16">
+        <h2 className="font-heading text-3xl font-bold leading-tight tracking-[-.02em] sm:text-[40px]">About me</h2>
+        <div className="flex flex-col gap-5 text-base leading-[1.7] text-slate-700 sm:text-lg">
+          <p className="reveal m-0">Nursing gave me a foundation in clinical responsibility, patient care and decision-making. Trauma and burns care showed me why coordination, timely action and dependable systems matter.</p>
+          <p className="reveal m-0">Entrepreneurship brought new challenges: turning an idea into an operating business, designing processes and building for sustainability.</p>
+          <p className="reveal m-0">Technology followed, along with HSE, which adds a focus on prevention and systems that protect people.</p>
+        </div>
+      </section>
+
+      <section className="container-shell pb-20" id="areas">
+        <p className="mb-6 text-[13px] font-semibold uppercase tracking-[.14em] text-royal">Professional areas</p>
+        {areas.map((area, index) => (
+          <article className={`area-row reveal${index === 1 ? " reveal-2" : index > 1 ? " reveal-3" : ""}`} key={area.number}>
+            <span className="font-heading text-sm font-bold text-royal">{area.number}</span>
+            <div>
+              <h3 className="text-xl font-bold tracking-[-.01em] sm:text-[26px]">{area.title}</h3>
+              <p className="mt-[10px] mb-0 leading-[1.55] text-slate-600">{area.description}</p>
+            </div>
+            <p className="m-0 text-[15px] leading-[1.9] text-graphite">{area.details}{area.experience && <><br />{area.experience}</>}</p>
+          </article>
+        ))}
+      </section>
+
+      <section className="container-shell pb-[72px]" id="work">
+        <div className="mb-9 flex items-end justify-between gap-5">
+          <h2 className="font-heading text-4xl font-bold tracking-[-.025em] sm:text-5xl">Selected work</h2>
+          <a className="mb-1 inline-flex shrink-0 items-center gap-2 font-semibold text-royal hover:text-teal" href="#project-index">All projects <Arrow /></a>
+        </div>
+        <ProjectShowcase />
+      </section>
+
+      <section className="container-shell pb-[72px]" id="skills">
+        <p className="mb-6 text-[13px] font-semibold uppercase tracking-[.14em] text-royal">Tools I work with</p>
+        <div className="skills-grid">
+          <div className="reveal">
+            <h3 className="skill-heading font-heading font-bold">Development</h3>
+            <p className="mt-3 mb-0 text-[15px] leading-[1.9] text-slate-600">Next.js<br />Node.js<br />npm</p>
+          </div>
+          <div className="reveal reveal-2">
+            <h3 className="skill-heading font-heading font-bold">DevOps & infrastructure</h3>
+            <div className="skill-detail-grid">
+              <div><b className="text-[13px] text-graphite">Systems & source</b><br />Linux<br />Git &amp; GitHub</div>
+              <div><b className="text-[13px] text-graphite">Containers &amp; orchestration</b><br />Docker · Docker Compose<br />Kubernetes</div>
+              <div><b className="text-[13px] text-graphite">Cloud &amp; automation</b><br />AWS<br />Terraform · Ansible</div>
+              <div><b className="text-[13px] text-graphite">CI/CD &amp; deployment</b><br />Jenkins<br />Vercel</div>
+              <div><b className="text-[13px] text-graphite">Observability</b><br />Prometheus<br />Grafana</div>
+              <div><b className="text-[13px] text-graphite">Release practices</b><br />Blue/green deployments<br />Canary releases</div>
+            </div>
+          </div>
+          <div className="reveal reveal-3">
+            <h3 className="skill-heading font-heading font-bold">Data &amp; services</h3>
+            <p className="mt-3 mb-0 text-[15px] leading-[1.9] text-slate-600">PostgreSQL<br />MongoDB<br />Payment gateway integration</p>
+          </div>
+        </div>
+        <p className="mt-8 mb-0 max-w-[640px] text-sm text-muted">Tools I use in my work and projects.</p>
+      </section>
+
+      <section className="container-shell pb-20" id="journey">
+        <p className="mb-6 text-[13px] font-semibold uppercase tracking-[.14em] text-royal">Journey and education</p>
+        <div className="journey-grid">
+          {journey.map((item, index) => (
+            <article className={`reveal${index === 1 ? " reveal-2" : index > 1 ? " reveal-3" : ""}`} key={item.title}>
+              <h3 className="journey-heading font-heading font-bold">{item.title}</h3>
+              <p className="mt-[10px] mb-0 text-[15px] leading-[1.6] text-slate-600">{item.description}</p>
+            </article>
           ))}
         </div>
-      </section>
-
-      <section className="section-space" id="about">
-        <div className="container-shell grid gap-12 lg:grid-cols-[.65fr_1.35fr]">
-          <div><p className="eyebrow">One way of seeing</p><p className="mt-5 font-heading text-sm font-semibold uppercase tracking-[.14em] text-muted">The connecting thread</p></div>
+        <div className="education-grid reveal" id="education">
           <div>
-            <h2 className="max-w-4xl font-heading text-3xl font-bold leading-tight sm:text-4xl lg:text-[3.2rem]">Good systems should care for people, run reliably, keep them safe and create lasting value.</h2>
-            <p className="section-copy mt-7">My background brings together clinical practice, engineering, safety and entrepreneurship. I approach them as connected parts of the same challenge: making essential services work better for the people who depend on them.</p>
-            <a className="mt-7 inline-flex items-center gap-3 text-sm font-bold text-royal hover:text-teal" href="#expertise">How I work <Arrow /></a>
+            <h3 className="font-heading text-xl font-bold">Education</h3>
+            <p className="mt-3 mb-0 text-[15px] leading-[1.7] text-slate-700">
+              <b>BSc Nursing &amp; Midwifery</b><br />Madonna University<br />Elele Campus, Rivers State<br /><br />
+              <b>Secondary school</b><br />Ogba Comprehensive High School<br />West African Examination Council (WAEC)
+            </p>
+          </div>
+          <div>
+            <h3 className="font-heading text-xl font-bold">Additional credentials</h3>
+            <ul className="mt-3 mb-0 list-none p-0 text-[15px] leading-[1.7] text-slate-700">
+              {credentials.map((credential, index) => (
+                <li className={`border-b border-slate-300 py-2${index === credentials.length - 1 ? " border-b-0" : ""}`} key={credential.label}>
+                  {credential.label} · <a className="text-royal underline hover:text-teal" href={credential.href} rel="noopener" target="_blank">{credential.site}</a>
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </section>
 
-      <section className="section-space border-y border-slate-200 bg-white" id="expertise">
-        <div className="container-shell">
-          <SectionIntro label="Professional expertise" title="Different disciplines. A shared responsibility." copy="I connect human care with dependable operations, thoughtful technology and responsible leadership." />
-          <div className="divide-y divide-slate-200 border-y border-slate-200">
-            {disciplines.map((item) => (
-              <article className="grid gap-4 py-7 sm:grid-cols-[4rem_1fr_1.1fr] sm:items-start sm:gap-8" key={item.number}>
-                <span className="font-heading text-sm font-bold text-teal">{item.number}</span>
-                <h3 className="text-xl font-bold sm:text-2xl">{item.title}</h3>
-                <p className="max-w-xl text-sm leading-7 text-muted">{item.body}</p>
-              </article>
-            ))}
-          </div>
+      <footer className="site-footer" id="contact">
+        <div>
+          <h2 className="font-heading font-bold">Let&apos;s talk technology, healthcare, safety and engineering.</h2>
+          <p className="site-footer-copy">Software project, healthcare initiative or technical collaboration: I welcome meaningful professional connections.</p>
+          <p className="site-footer-links">
+            <a className="hover:text-white" href="mailto:deregisnow@gmail.com">Email</a> · {" "}
+            <a className="hover:text-white" href="https://www.linkedin.com/in/regius-goodlive/" rel="noopener" target="_blank">LinkedIn</a> · {" "}
+            <a className="hover:text-white" href="https://github.com/RegiSnow" rel="noopener" target="_blank">GitHub</a> · {" "}
+            <a className="hover:text-white" href="https://x.com/snow_regi78654" rel="noopener" target="_blank">X</a> · Nigeria
+          </p>
         </div>
-      </section>
-
-      <section className="section-space" id="work">
-        <div className="container-shell">
-          <div className="flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
-            <SectionIntro label="Selected work" title="Work in progress, with room for proof." copy="Project details will be published when the scope, contribution and outcomes are ready to share." />
-            <span className="mb-12 inline-flex w-fit border border-slate-300 px-3 py-2 text-xs font-semibold uppercase tracking-wider text-muted">Verified projects to be added</span>
-          </div>
-          <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-            <article className="flex min-h-72 flex-col justify-between bg-graphite p-7 text-white md:col-span-2 lg:col-span-1">
-              <div className="flex items-center justify-between"><span className="text-xs font-bold uppercase tracking-[.15em] text-teal">Healthcare venture</span><Arrow diagonal /></div>
-              <div><h3 className="text-2xl font-bold">Nivexia Integrated Healthcare Ltd.</h3><p className="mt-3 text-sm leading-6 text-slate-300">Founder & CEO. Further company and project information to be provided.</p></div>
-              <a className="flex items-center justify-between border-t border-white/20 pt-4 text-xs font-semibold uppercase tracking-wider text-slate-300 transition-colors hover:text-white" href="https://www.nivexiahealth.com" rel="noreferrer" target="_blank">Visit Nivexia <Arrow diagonal /></a>
-            </article>
-            <ProjectPlaceholder index="02" category="DevOps" />
-            <ProjectPlaceholder index="03" category="Health & safety" />
-          </div>
-        </div>
-      </section>
-
-      <section className="section-space bg-graphite text-white" id="journey">
-        <div className="container-shell">
-          <SectionIntro dark label="Experience" title="Care, safety and healthcare enterprise." copy="Professional roles across clinical nursing, occupational health, HSE and healthcare entrepreneurship." />
-          <div className="border-y border-white/20">
-            {experience.map((item) => (
-              <article className="grid gap-3 border-b border-white/15 py-6 last:border-0 sm:grid-cols-[1fr_auto] sm:items-center sm:gap-8" key={`${item.employer}-${item.role}`}>
-                <div><h3 className="text-lg font-bold sm:text-xl">{item.role}</h3><p className="mt-1 text-sm text-slate-300">{item.employer}</p></div>
-                <span className="text-sm leading-6 text-slate-300">{item.dates}</span>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="section-space border-b border-slate-200 bg-white" id="education">
-        <div className="container-shell grid gap-12 lg:grid-cols-[.8fr_1.2fr]">
-          <div><SectionIntro label="Education & credentials" title="Built on a foundation of learning." copy="Nursing education, secondary education and professional life-support and HSE credentials." /><p className="border-l-2 border-teal pl-4 text-sm leading-6 text-muted">Completion dates were not provided and are not inferred.</p></div>
-          <div className="border-y border-slate-200 py-6">
-            <article className="border-b border-slate-200 pb-6">
-              <p className="text-xs font-bold uppercase tracking-[.14em] text-royal">University education</p>
-              <h3 className="mt-2 text-2xl font-bold">Bachelor’s in Nursing Science, RN, RM</h3>
-              <p className="mt-2 text-sm text-muted">Madonna University, Elele Campus, Rivers State · Completion date not provided</p>
-            </article>
-            <article className="border-b border-slate-200 py-6">
-              <p className="text-xs font-bold uppercase tracking-[.14em] text-royal">Secondary education</p>
-              <h3 className="mt-2 text-xl font-bold">Ogba Comprehensive High School</h3>
-              <p className="mt-2 text-sm text-muted">West African Examination Council · Completion date not provided</p>
-            </article>
-            <div className="pt-6"><p className="text-xs font-bold uppercase tracking-[.14em] text-muted">Professional certifications</p>
-              <ul className="mt-3 divide-y divide-slate-200">
-                {credentials.map((item) => (
-                  <li className="flex flex-col gap-1 py-4 sm:flex-row sm:items-center sm:justify-between" key={item.title}>
-                    <div><h3 className="font-semibold text-graphite">{item.title}</h3><p className="mt-1 text-sm text-muted">{item.issuer}</p></div>
-                    <a className="inline-flex items-center gap-2 text-sm font-semibold text-royal hover:text-teal" href={item.href} rel="noreferrer" target="_blank">Issuer website <Arrow diagonal /><span className="sr-only"> (opens in a new tab)</span></a>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="section-space" id="skills">
-        <div className="container-shell grid gap-10 lg:grid-cols-[.8fr_1.2fr]">
-          <div><SectionIntro label="Technical interests" title="Tools and systems I’m exploring." copy="These are areas of professional interest, not a claim of certification or mastery." /></div>
-          <div className="flex content-start flex-wrap gap-2.5">
-            {interests.map((interest) => <span className="border border-slate-300 bg-white px-4 py-3 text-sm font-medium text-graphite" key={interest}>{interest}</span>)}
-          </div>
-        </div>
-      </section>
-
-      <section className="section-space border-y border-slate-200 bg-white" id="insights">
-        <div className="container-shell grid gap-8 md:grid-cols-[.8fr_1.2fr] md:items-center">
-          <div><p className="eyebrow">Insights</p><h2 className="section-heading mt-5">Ideas worth sharing, when they’re ready.</h2></div>
-          <div className="border-l-2 border-teal bg-cloud p-6 sm:p-8"><p className="text-sm font-semibold text-graphite">No articles published yet</p><p className="mt-2 text-sm leading-6 text-muted">Writing and speaking links will appear here when available.</p></div>
-        </div>
-      </section>
-
-      <section className="bg-royal py-16 text-white sm:py-20" id="contact">
-        <div className="container-shell grid gap-8 md:grid-cols-[1fr_auto] md:items-end">
-          <div><p className="text-xs font-bold uppercase tracking-[.17em] text-blue-200">Contact</p><h2 className="mt-5 max-w-3xl font-heading text-4xl font-bold leading-tight sm:text-5xl">Let’s build systems that work better for people.</h2><p className="mt-5 max-w-2xl text-base leading-7 text-blue-100">I welcome thoughtful conversations across healthcare, technology, safety and enterprise.</p></div>
-          <div className="border border-white/30 bg-white/10 p-5 text-sm">
-            <p className="font-semibold">Start a conversation</p>
-            <a className="mt-2 inline-block text-blue-100 underline decoration-white/50 underline-offset-4 hover:text-white" href="mailto:deregisnow@gmail.com">deregisnow@gmail.com</a>
-            <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2 border-t border-white/20 pt-4">
-              {profiles.map((profile) => <a className="font-semibold text-white hover:text-blue-200" href={profile.href} key={profile.label} rel="noreferrer" target="_blank">{profile.label}<span className="sr-only"> (opens in a new tab)</span></a>)}
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <footer className="bg-graphite py-7 text-white">
-        <div className="container-shell flex flex-col gap-3 text-sm sm:flex-row sm:items-center sm:justify-between"><a className="font-heading font-bold" href="#home">Regius Goodlive<span className="text-teal">.</span></a><a className="text-xs text-slate-300 hover:text-white" href="https://www.nivexiahealth.com" rel="noreferrer" target="_blank">Nivexia Integrated Healthcare Ltd.<span className="sr-only"> (opens in a new tab)</span></a><p className="text-xs text-slate-400">© {new Date().getFullYear()} Regius Goodlive</p></div>
+        <a className="btn btn-primary shrink-0 px-8 py-[18px] font-semibold" href="mailto:deregisnow@gmail.com">Get in touch <Arrow /></a>
       </footer>
     </main>
   );

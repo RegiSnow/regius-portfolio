@@ -21,8 +21,10 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <a className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:bg-white focus:px-4 focus:py-3" href="#main">
           Skip to content
         </a>
-        <SiteHeader />
-        {children}
+        <div className="site-canvas">
+          <SiteHeader />
+          {children}
+        </div>
       </body>
     </html>
   );
